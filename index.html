@@ -46,25 +46,35 @@
       <thead><tr><th>Actividad</th><th>Nota</th><th>%</th><th>Acumulado</th></tr></thead><tbody id="filas"></tbody>
     </table>
     <div class="definitiva"><span>Definitiva</span><span id="definitiva" class="nota-final"></span></div>
-    <div class="retroalimentacion" style="margin-top:18px;line-height:1.9;font-weight:700">
-      <div id="retroS1"></div>
-      <div id="retroS4" style="color:#545b62">Retroalimentación Taller S5</div>
-    </div>
   </section>
 </main>
 <script>
 /* EDITAR SOLO ESTE BLOQUE DE CONFIGURACIÓN Y DATOS. */
 const CONFIG={
-  titulo:"Socialización de Notas",
-  periodo:"Período 2026-II",
-  asignatura:"Inteligencia de Negocios",
-  programa:"Ingeniería de Sistemas",
-  codigoPrograma:"IS",
-  docente:"Julio Ricardo Martínez Montezuma",
-  logo:"https://campusvirtual.unicomfacauca.edu.co/pluginfile.php/46925/course/overviewfiles/CURVAS-Logo-acreditacio%CC%81n-institucional-2022-01-2.png",
-  actividades:[
-    {nombre:"Taller C2S1",porcentaje:20},
-    {nombre:"Taller C2S4",porcentaje:70}
+  "titulo": "Socialización de Notas",
+  "periodo": "Período 2026-II",
+  "asignatura": "Inteligencia de Negocios",
+  "programa": "Ingeniería de Sistemas",
+  "codigoPrograma": "IS",
+  "docente": "Julio Ricardo Martínez Montezuma",
+  "logo": "https://campusvirtual.unicomfacauca.edu.co/pluginfile.php/46925/course/overviewfiles/CURVAS-Logo-acreditacio%CC%81n-institucional-2022-01-2.png",
+  "actividades": [
+    {
+      "nombre": "Taller C3S1",
+      "porcentaje": 15
+    },
+    {
+      "nombre": "Taller C3S2",
+      "porcentaje": 15
+    },
+    {
+      "nombre": "Exposición C3S4",
+      "porcentaje": 50
+    },
+    {
+      "nombre": "Quiz Saber Pro",
+      "porcentaje": 10
+    }
   ]
 };
 /* Formato por estudiante: "documento": {nombre, notas, acumulados, asistencia, definitiva}. */
@@ -72,381 +82,375 @@ const ESTUDIANTES={
   "1063807451": {
     "nombre": "BARRIOS ORTEGA MARIA JOSE",
     "notas": [
-      "3,6",
-      "3,6"
+      5.0,
+      4.5,
+      5.0,
+      4.8
     ],
     "acumulados": [
-      "0,72",
-      "2,52"
+      0.75,
+      0.68,
+      2.5,
+      0.48
     ],
-    "asistencia": "0,3",
-    "definitiva": "3,5"
+    "asistencia": 0.3,
+    "definitiva": 4.9
   },
   "1022936723": {
     "nombre": "BUITRAGO MOLINA JAKSON ALEJANDRO",
     "notas": [
-      "4,0",
-      "3,1"
+      1.0,
+      4.5,
+      5.0,
+      4.5
     ],
     "acumulados": [
-      "0,80",
-      "2,17"
+      0.15,
+      0.68,
+      2.5,
+      0.45
     ],
-    "asistencia": "0,4",
-    "definitiva": "3,4"
+    "asistencia": 0.5,
+    "definitiva": 4.3
   },
   "1058547462": {
-    "nombre": "CANOLA MUÑOZ PAULA ISABELLA",
+    "nombre": "CANOLA MUNOZ PAULA ISABELLA",
     "notas": [
-      "4,7",
-      "4,0"
+      5.0,
+      4.5,
+      5.0,
+      4.5
     ],
     "acumulados": [
-      "0,94",
-      "2,80"
+      0.75,
+      0.68,
+      2.5,
+      0.45
     ],
-    "asistencia": "0,4",
-    "definitiva": "4,1"
+    "asistencia": 0.4,
+    "definitiva": 4.8
   },
   "1002968686": {
     "nombre": "CHICANGANA CAMPO DIEGO ALEJANDRO",
     "notas": [
-      "1,0",
-      "3,4"
+      5.0,
+      4.5,
+      4.0,
+      0.0
     ],
     "acumulados": [
-      "0,20",
-      "2,38"
+      0.75,
+      0.68,
+      2.0,
+      0.0
     ],
-    "asistencia": "0,3",
-    "definitiva": "2,9"
+    "asistencia": 0.4,
+    "definitiva": 3.8
   },
   "1061218266": {
     "nombre": "FERNANDEZ DIAZ SAMUEL",
     "notas": [
-      "4,0",
-      "4,0"
+      5.0,
+      4.5,
+      3.8,
+      4.3
     ],
     "acumulados": [
-      "0,80",
-      "2,80"
+      0.75,
+      0.68,
+      1.9,
+      0.43
     ],
-    "asistencia": "0,4",
-    "definitiva": "4,0"
+    "asistencia": 0.4,
+    "definitiva": 4.2
   },
   "1051816585": {
     "nombre": "LAMADRID CALDERON YEISON ANDRES",
     "notas": [
-      "4,0",
-      "3,1"
+      1.0,
+      1.0,
+      5.0,
+      4.0
     ],
     "acumulados": [
-      "0,80",
-      "2,17"
+      0.15,
+      0.15,
+      2.5,
+      0.4
     ],
-    "asistencia": "0,5",
-    "definitiva": "3,5"
+    "asistencia": 0.5,
+    "definitiva": 3.7
   },
   "1059595893": {
     "nombre": "LIZ VALENCIA JULIAN ALBERTO",
     "notas": [
-      "3,2",
-      "3,6"
+      5.0,
+      4.5,
+      4.0,
+      4.8
     ],
     "acumulados": [
-      "0,64",
-      "2,52"
+      0.75,
+      0.68,
+      2.0,
+      0.48
     ],
-    "asistencia": "0,4",
-    "definitiva": "3,6"
+    "asistencia": 0.4,
+    "definitiva": 4.3
   },
   "1002966444": {
     "nombre": "MANQUILLO TOSE HEITAN SANTIAGO",
     "notas": [
-      "3,6",
-      "3,6"
+      5.0,
+      4.5,
+      5.0,
+      4.8
     ],
     "acumulados": [
-      "0,72",
-      "2,52"
+      0.75,
+      0.68,
+      2.5,
+      0.48
     ],
-    "asistencia": "0,5",
-    "definitiva": "3,7"
+    "asistencia": 0.5,
+    "definitiva": 4.9
   },
   "1003103760": {
     "nombre": "MANZANO TRUQUE JUAN MANUEL",
     "notas": [
-      "3,2",
-      "3,6"
+      5.0,
+      4.5,
+      4.0,
+      3.9
     ],
     "acumulados": [
-      "0,64",
-      "2,52"
+      0.75,
+      0.68,
+      2.0,
+      0.39
     ],
-    "asistencia": "0,5",
-    "definitiva": "3,7"
+    "asistencia": 0.5,
+    "definitiva": 4.3
   },
   "1002822113": {
     "nombre": "MARTINEZ GRUESO JEYLER ANTONIO",
     "notas": [
-      "1,0",
-      "3,8"
+      1.0,
+      1.0,
+      5.0,
+      0.0
     ],
     "acumulados": [
-      "0,20",
-      "2,66"
+      0.15,
+      0.15,
+      2.5,
+      0.0
     ],
-    "asistencia": "0,4",
-    "definitiva": "3,3"
+    "asistencia": 0.4,
+    "definitiva": 3.2
   },
-  "1002959640": {
-    "nombre": "ORDOÑEZ CAMPO JHOAN SEBASTIAN",
+  "1022959640": {
+    "nombre": "ORDONEZ CAMPO JHOAN SEBASTIAN",
     "notas": [
-      "4,7",
-      "4,0"
+      5.0,
+      4.5,
+      5.0,
+      4.5
     ],
     "acumulados": [
-      "0,94",
-      "2,80"
+      0.75,
+      0.68,
+      2.5,
+      0.45
     ],
-    "asistencia": "0,5",
-    "definitiva": "4,2"
+    "asistencia": 0.5,
+    "definitiva": 4.9
   },
   "1062285278": {
     "nombre": "PAZ FERNANDEZ YULIETH ROSSANA",
     "notas": [
-      "3,8",
-      "3,8"
+      5.0,
+      4.5,
+      4.0,
+      4.8
     ],
     "acumulados": [
-      "0,76",
-      "2,66"
+      0.75,
+      0.68,
+      2.0,
+      0.48
     ],
-    "asistencia": "0,4",
-    "definitiva": "3,8"
+    "asistencia": 0.4,
+    "definitiva": 4.3
   },
   "1116914295": {
     "nombre": "PIRA SANCHEZ KEVIN ANDRES",
     "notas": [
-      "1,0",
-      "3,4"
+      5.0,
+      4.5,
+      4.0,
+      4.3
     ],
     "acumulados": [
-      "0,20",
-      "2,38"
+      0.75,
+      0.68,
+      2.0,
+      0.43
     ],
-    "asistencia": "0,3",
-    "definitiva": "2,9"
+    "asistencia": 0.3,
+    "definitiva": 4.2
   },
   "1002965097": {
     "nombre": "ROSADA OTERO SANTIAGO",
     "notas": [
-      "3,8",
-      "4,3"
+      5.0,
+      1.0,
+      4.0,
+      4.8
     ],
     "acumulados": [
-      "0,76",
-      "3,01"
+      0.75,
+      0.15,
+      2.0,
+      0.48
     ],
-    "asistencia": "0,5",
-    "definitiva": "4,3"
+    "asistencia": 0.5,
+    "definitiva": 3.9
   },
   "1002821756": {
     "nombre": "SANCHEZ CHAMORRO KEVIN ANDRES",
     "notas": [
-      "3,8",
-      "3,8"
+      5.0,
+      4.5,
+      4.0,
+      4.3
     ],
     "acumulados": [
-      "0,76",
-      "2,66"
+      0.75,
+      0.68,
+      2.0,
+      0.43
     ],
-    "asistencia": "0,2",
-    "definitiva": "3,6"
+    "asistencia": 0.3,
+    "definitiva": 4.2
   },
   "1002967562": {
     "nombre": "TINTINAGO VALVERDE DANA SOFIA",
     "notas": [
-      "4,0",
-      "4,0"
+      5.0,
+      4.5,
+      5.0,
+      5.0
     ],
     "acumulados": [
-      "0,80",
-      "2,80"
+      0.75,
+      0.68,
+      2.5,
+      0.5
     ],
-    "asistencia": "0,2",
-    "definitiva": "3,8"
+    "asistencia": 0.3,
+    "definitiva": 4.7
   },
   "1058547582": {
-    "nombre": "TRUJILLO ORTEGA ANNY DAIANNA",
+    "nombre": "TRUJILLO ORTEGA ANNY DAIANA",
     "notas": [
-      "4,0",
-      "4,0"
+      5.0,
+      4.5,
+      5.0,
+      4.7
     ],
     "acumulados": [
-      "0,80",
-      "2,80"
+      0.75,
+      0.68,
+      2.5,
+      0.47
     ],
-    "asistencia": "0,3",
-    "definitiva": "3,9"
+    "asistencia": 0.4,
+    "definitiva": 4.8
   },
   "1061699726": {
-    "nombre": "VALENCIA NUÑEZ CARLOS EDUARDO",
+    "nombre": "VALENCIA NUNEZ CARLOS EDUARDO",
     "notas": [
-      "4,0",
-      "4,0"
+      5.0,
+      4.5,
+      5.0,
+      4.8
     ],
     "acumulados": [
-      "0,80",
-      "2,80"
+      0.75,
+      0.68,
+      2.5,
+      0.48
     ],
-    "asistencia": "0,4",
-    "definitiva": "4,0"
+    "asistencia": 0.5,
+    "definitiva": 4.9
   },
   "1058547700": {
     "nombre": "YELA VEGA MIGUEL ALEJANDRO",
     "notas": [
-      "4,0",
-      "4,0"
+      5.0,
+      4.5,
+      5.0,
+      4.5
     ],
     "acumulados": [
-      "0,80",
-      "2,80"
+      0.75,
+      0.68,
+      2.5,
+      0.45
     ],
-    "asistencia": "0,3",
-    "definitiva": "3,9"
+    "asistencia": 0.4,
+    "definitiva": 4.8
   },
   "1059236425": {
     "nombre": "ZEMANATE ALFARO VICTOR MANUELLE",
     "notas": [
-      "4,0",
-      "4,0"
+      5.0,
+      4.5,
+      3.8,
+      4.3
     ],
     "acumulados": [
-      "0,80",
-      "2,80"
+      0.75,
+      0.68,
+      1.9,
+      0.43
     ],
-    "asistencia": "0,3",
-    "definitiva": "3,9"
+    "asistencia": 0.4,
+    "definitiva": 4.2
   },
   "1063807353": {
     "nombre": "ZEMANATE CARLOZAMA JOSE GABRIEL",
     "notas": [
-      "1,0",
-      "1,0"
+      0.0,
+      0.0,
+      0.0,
+      4.3
     ],
     "acumulados": [
-      "0,20",
-      "0,70"
+      0.0,
+      0.0,
+      0.0,
+      0.43
     ],
-    "asistencia": "0",
-    "definitiva": "0,9"
+    "asistencia": 0.1,
+    "definitiva": 0.5
   }
 };
 
-const RETRO_S1={
-  "1002965097": "Carpeta_S1/Retroalimentacion_Grupo_11_Telco_Churn_C2S1_Formato_Unificado.pdf",
-  "1058547582": "Carpeta_S1/Retroalimentacion_Grupo_1_Telco_Churn_C2S1_Nota_4_00.pdf",
-  "1061699726": "Carpeta_S1/Retroalimentacion_Grupo_1_Telco_Churn_C2S1_Nota_4_00.pdf",
-  "1061218266": "Carpeta_S1/Retroalimentacion_Grupo_2_Telco_Churn_C2S1_Formato_Unificado.pdf",
-  "1059236425": "Carpeta_S1/Retroalimentacion_Grupo_2_Telco_Churn_C2S1_Formato_Unificado.pdf",
-  "1002959640": "Carpeta_S1/Retroalimentacion_Grupo_4_Telco_Churn_C2S1_Formato_Unificado.pdf",
-  "1059595893": "Carpeta_S1/Retroalimentacion_Grupo_5_Telco_Churn_C2S1_Formato_Unificado.pdf",
-  "1003103760": "Carpeta_S1/Retroalimentacion_Grupo_5_Telco_Churn_C2S1_Formato_Unificado.pdf",
-  "1116914295": "Carpeta_S1/Retroalimentacion_Grupo_6_Telco_Churn_C2S1_No_Entregado.pdf",
-  "1002968686": "Carpeta_S1/Retroalimentacion_Grupo_6_Telco_Churn_C2S1_No_Entregado.pdf",
-  "1063807451": "Carpeta_S1/Retroalimentacion_Grupo_7_Telco_Churn_C2S1.pdf",
-  "1002966444": "Carpeta_S1/Retroalimentacion_Grupo_7_Telco_Churn_C2S1.pdf",
-  "1058547700": "Carpeta_S1/Retroalimentacion_Grupo_8_Telco_Churn_C2S1.pdf",
-  "1051816585": "Carpeta_S1/Retroalimentacion_Grupo_9_Telco_Churn_C2S1_Formato_Unificado.pdf",
-  "1022936723": "Carpeta_S1/Retroalimentacion_Grupo_9_Telco_Churn_C2S1_Formato_Unificado.pdf",
-  "1058547462": "Carpeta_S1/Retroalimentacion_Grupo_10_Telco_Churn_C2S1_Formato_Unificado.pdf",
-  "1002967562": "Carpeta_S1/Retroalimentacion_Grupo_10_Telco_Churn_C2S1_Formato_Unificado.pdf",
-  "1062285278": "Carpeta_S1/Retroalimentacion_Grupo_11_Telco_Churn_C2S1_Formato_Unificado.pdf",
-  "1002821756": "Carpeta_S1/Retroalimentacion_Grupo_11_Telco_Churn_C2S1_Formato_Unificado.pdf"
-};
-const RETRO_S5={
-  "1063807451": "Carpeta_S5/Retroalimentacion_Grupo_1_Hotel_Booking_Actualizada.pdf",
-  "1002966444": "Carpeta_S5/Retroalimentacion_Grupo_1_Hotel_Booking_Actualizada.pdf",
-  "1022936723": "Carpeta_S5/Retroalimentacion_Grupo_2_Citas_Medicas_Brasil.pdf",
-  "1051816585": "Carpeta_S5/Retroalimentacion_Grupo_2_Citas_Medicas_Brasil.pdf",
-  "1002967562": "Carpeta_S5/Retroalimentacion_Grupo_3_Olist_Brasil_Formato_Unificado.pdf",
-  "1058547462": "Carpeta_S5/Retroalimentacion_Grupo_3_Olist_Brasil_Formato_Unificado.pdf",
-  "1058547582": "Carpeta_S5/Retroalimentacion_Grupo_4_Kickstarter_Nota_4_00.pdf",
-  "1061699726": "Carpeta_S5/Retroalimentacion_Grupo_4_Kickstarter_Nota_4_00.pdf",
-  "1002965097": "Carpeta_S5/Retroalimentacion_Grupo_5_Titanic_Formato_Unificado.pdf",
-  "1002968686": "Carpeta_S5/Retroalimentacion_Grupo_6_Hotel_Booking.pdf",
-  "1116914295": "Carpeta_S5/Retroalimentacion_Grupo_6_Hotel_Booking.pdf",
-  "1059595893": "Carpeta_S5/Retroalimentacion_Grupo_7_Citas_Medicas_Brasil.pdf",
-  "1003103760": "Carpeta_S5/Retroalimentacion_Grupo_7_Citas_Medicas_Brasil.pdf",
-  "1002959640": "Carpeta_S5/Retroalimentacion_Grupo_8_Olist_Brasil_Formato_Unificado.pdf",
-  "1058547700": "Carpeta_S5/Retroalimentacion_Grupo_8_Olist_Brasil_Formato_Unificado.pdf",
-  "1062285278": "Carpeta_S5/Retroalimentacion_Grupo_9_Kickstarter_Formato_Corregido.pdf",
-  "1002821756": "Carpeta_S5/Retroalimentacion_Grupo_9_Kickstarter_Formato_Corregido.pdf",
-  "1002822113": "Carpeta_S5/Retroalimentacion_Grupo_10_Kickstarter_Formato_Unificado.pdf",
-  "1061218266": "Carpeta_S5/Retroalimentacion_Grupo_11_Titanic_Formato_Unificado.pdf",
-  "1059236425": "Carpeta_S5/Retroalimentacion_Grupo_11_Titanic_Formato_Unificado.pdf"
-};
 const $=id=>document.getElementById(id);
-const fmt=n=>typeof n==='string'?n:Number(n).toLocaleString('es-CO',{minimumFractionDigits:1,maximumFractionDigits:2});
+const fmt=n=>Number(n).toLocaleString('es-CO',{minimumFractionDigits:1,maximumFractionDigits:2});
+const fmtAc=n=>Number(n).toLocaleString('es-CO',{minimumFractionDigits:2,maximumFractionDigits:2});
 const fmtId=id=>id.replace(/\B(?=(\d{3})+(?!\d))/g,'.');
 const faltasPorAcumulado={"0.5":0,"0.4":1,"0.3":2,"0.2":3,"0.1":4,"0.0":5};
 function iniciar(){document.title=`Consulta de notas — ${CONFIG.asignatura}`;$('logo').src=CONFIG.logo;$('titulo').textContent=CONFIG.titulo;$('periodo').textContent=CONFIG.periodo;$('asignatura').textContent=CONFIG.asignatura;$('programa').textContent=CONFIG.programa;$('docente').textContent=CONFIG.docente}
 function ocultar(){$('resultado').style.display='none';$('mensaje').style.display='none'}
-function actualizarRetroalimentacion(id){
-  const contenedor=$('retroS1');
-  contenedor.replaceChildren();
-  const notaS1=Number(String(ESTUDIANTES[id]?.notas?.[0] ?? '').replace(',','.'));
-  const ruta=notaS1===1 ? null : RETRO_S1[id];
-  if(notaS1===1){
-    const texto=document.createElement('span');
-    texto.textContent='Taller Semana S1 no Presentado';
-    texto.style.color='#000';
-    contenedor.appendChild(texto);
-  }else if(ruta){
-    const enlace=document.createElement('a');
-    enlace.textContent='Retroalimentación Taller S1';
-    enlace.href=ruta.split('/').map(encodeURIComponent).join('/');
-    enlace.target='_blank';
-    enlace.rel='noopener noreferrer';
-    contenedor.appendChild(enlace);
-  }else{
-    const texto=document.createElement('span');
-    texto.textContent='Retroalimentación Taller S1';
-    texto.style.color='#545b62';
-    contenedor.appendChild(texto);
-  }
-}
-function actualizarRetroalimentacionS5(id){
-  const contenedor=$('retroS4');
-  contenedor.replaceChildren();
-  const notaS5=Number(String(ESTUDIANTES[id]?.notas?.[1] ?? '').replace(',','.'));
-  const ruta=notaS5===1 ? null : RETRO_S5[id];
-  if(notaS5===1){
-    const texto=document.createElement('span');
-    texto.textContent='Taller Semana S5 no Presentado';
-    texto.style.color='#000';
-    contenedor.appendChild(texto);
-  }else if(ruta){
-    const enlace=document.createElement('a');
-    enlace.textContent='Retroalimentación Taller S5';
-    enlace.href=ruta.split('/').map(encodeURIComponent).join('/');
-    enlace.target='_blank';
-    enlace.rel='noopener noreferrer';
-    contenedor.appendChild(enlace);
-  }else{
-    const texto=document.createElement('span');
-    texto.textContent='Retroalimentación Taller S5';
-    texto.style.color='#545b62';
-    contenedor.appendChild(texto);
-  }
-}
-function fila(celdas){const tr=document.createElement('tr');celdas.forEach((valor,i)=>{const td=document.createElement('td');td.textContent=valor;if(i===1&&Number(valor.replace?.(',','.'))<3)td.classList.add('perdida');tr.appendChild(td)});return tr}
+function fila(celdas){const tr=document.createElement('tr');celdas.forEach((valor,i)=>{const td=document.createElement('td');td.textContent=valor;if(celdas[0]!=='Faltas'&&i===1&&Number(valor.replace?.(',','.'))<3)td.classList.add('perdida');tr.appendChild(td)});return tr}
 $('formulario').addEventListener('submit',e=>{e.preventDefault();const id=$('documento').value.replace(/\D/g,''),d=ESTUDIANTES[id];ocultar();if(!d){$('mensaje').style.display='block';return}
-  actualizarRetroalimentacion(id);actualizarRetroalimentacionS5(id);$('idSalida').textContent=fmtId(id);$('nombreSalida').textContent=d.nombre;$('programaSalida').textContent=CONFIG.codigoPrograma;$('filas').replaceChildren();
-  CONFIG.actividades.forEach((a,i)=>$('filas').appendChild(fila([a.nombre,fmt(d.notas[i]),`${fmt(a.porcentaje)}%`,fmt(d.acumulados[i])])));
-  $('filas').appendChild(fila(['Faltas',String(faltasPorAcumulado[Number(String(d.asistencia).replace(',','.')).toFixed(1)] ?? '—'),'10%',fmt(d.asistencia)]));
-  $('definitiva').textContent=fmt(d.definitiva);$('definitiva').classList.toggle('perdida',Number(String(d.definitiva).replace(',','.'))<3);$('resultado').style.display='block'
+  $('idSalida').textContent=fmtId(id);$('nombreSalida').textContent=d.nombre;$('programaSalida').textContent=CONFIG.codigoPrograma;$('filas').replaceChildren();
+  CONFIG.actividades.forEach((a,i)=>$('filas').appendChild(fila([a.nombre,fmt(d.notas[i]),`${a.porcentaje}%`,fmtAc(d.acumulados[i])])));
+  $('filas').appendChild(fila(['Faltas',String(faltasPorAcumulado[Number(d.asistencia).toFixed(1)]),'10%',fmtAc(d.asistencia)]));
+  $('definitiva').textContent=fmt(d.definitiva);$('definitiva').classList.toggle('perdida',d.definitiva<3);$('resultado').style.display='block'
 });
 $('limpiar').addEventListener('click',()=>{$('documento').value='';ocultar();$('documento').focus()});
 iniciar();
